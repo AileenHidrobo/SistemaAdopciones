@@ -1,0 +1,59 @@
+﻿@model IEnumerable<SistemaAdopciones.Models.Seguimiento>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.FechaVisita)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Observacion)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.EstadoMascota)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Recomendacion)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Refugio)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.FechaVisita)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Observacion)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.EstadoMascota)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Recomendacion)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Refugio.RefugioId)
+            </td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.SeguimientoId">Edit</a> |
+                <a asp-action="Details" asp-route-id="@item.SeguimientoId">Details</a> |
+                <a asp-action="Delete" asp-route-id="@item.SeguimientoId">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

@@ -1,0 +1,92 @@
+﻿@{
+    ViewData["Title"] = "Inicio";
+}
+
+<div class="text-center mt-5">
+    <h1 class="display-4">🐾 Sistema de Adopciones de Mascotas</h1>
+
+    <p class="lead mt-3">
+        Plataforma para gestionar mascotas, adoptantes, refugios,
+        solicitudes de adopción y seguimientos.
+    </p>
+
+    <hr class="my-4" />
+
+    <div class="row mt-5">
+
+        <div class="col-md-4 mb-3">
+            <div class="card shadow">
+                <div class="card-body">
+                    <h5 class="card-title">🐶 Mascotas</h5>
+                    <p class="card-text">
+                        Registro y administración de mascotas disponibles para adopción.
+                    </p>
+                    <a asp-controller="Mascotas" asp-action="Index" class="btn btn-primary">
+                        Ver Mascotas
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-3">
+            <div class="card shadow">
+                <div class="card-body">
+                    <h5 class="card-title">👨‍👩‍👧 Adoptantes</h5>
+                    <p class="card-text">
+                        Gestión de personas interesadas en adoptar una mascota.
+                    </p>
+                    <a asp-controller="Adoptantes" asp-action="Index" class="btn btn-primary">
+                        Ver Adoptantes
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-3">
+            <div class="card shadow">
+                <div class="card-body">
+                    <h5 class="card-title">🏠 Refugios</h5>
+                    <p class="card-text">
+                        Administración de refugios y centros de acogida.
+                    </p>
+                    <a asp-controller="Refugio" asp-action="Index" class="btn btn-primary">
+                        Ver Refugios
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="row mt-4">
+
+        <div class="col-md-6 mb-3">
+            <div class="card shadow">
+                <div class="card-body">
+                    <h5 class="card-title">📋 Solicitudes</h5>
+                    <p class="card-text">
+                        Seguimiento de solicitudes de adopción registradas.
+                    </p>
+                    <a asp-controller="Solicitud" asp-action="Index" class="btn btn-primary">
+                        Ver Solicitudes
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 mb-3">
+            <div class="card shadow">
+                <div class="card-body">
+                    <h5 class="card-title">🔎 Seguimientos</h5>
+                    <p class="card-text">
+                        Control y monitoreo posterior a las adopciones realizadas.
+                    </p>
+                    <a asp-controller="Seguimiento" asp-action="Index" class="btn btn-primary">
+                        Ver Seguimientos
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
